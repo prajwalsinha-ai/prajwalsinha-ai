@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Prajwal Sinha
 
-<!--
-**prajwalsinha-ai/prajwalsinha-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE-AIML student, recruiter, and founder of [Kivoo](https://kivooai.com), where I build AI video ads for brands.
 
-Here are some ideas to get you started:
+I am building in public here, with a focus on AI agents and AI safety. Small, useful tools, shipped properly, with tests and CI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I am building now
+
+- [prompt-injection-scanner](https://github.com/prajwalsinha-ai/prompt-injection-scanner) - scans code, PRs and docs for hidden instructions that try to hijack AI coding agents
+
+## What I work on
+
+- AI agents that handle email, calendar and tasks
+- Prompt injection and agent safety
+- Python and GitHub Actions
+
+## Contact
+
+- Email: prajwalsinha51@gmail.com
+- Website: https://kivooai.com
