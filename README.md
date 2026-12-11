@@ -2,7 +2,7 @@
 
 CSE-AIML student from Delhi. I build AI agents and the safety tools they need, and recruit on the side.
 
-[kivooai.com](https://kivooai.com) · [prajwalsinha51@gmail.com](mailto:prajwalsinha51@gmail.com)
+[prajwalsinha51@gmail.com](mailto:prajwalsinha51@gmail.com)
 
 ---
 
