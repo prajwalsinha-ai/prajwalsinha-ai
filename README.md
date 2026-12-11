@@ -11,6 +11,7 @@ CSE-AIML student from Delhi. I build AI agents and the safety tools they need, a
 | Project | What it does | Stack |
 |---|---|---|
 | [multi-agent-coder](https://github.com/prajwalsinha-ai/multi-agent-coder) | A mini Claude Code: planner agent, MCP-style tools, internal RAG over your docs | Python |
+| [agent-repo-memory](https://github.com/prajwalsinha-ai/agent-repo-memory) | Learn repo facts from past agent sessions so the next one stops rediscovering them | Python |
 | [agent-multi-model-router](https://github.com/prajwalsinha-ai/agent-multi-model-router) | Route agent tasks to the right model and log what it saved you | Python |
 | [agent-app-tester](https://github.com/prajwalsinha-ai/agent-app-tester) | Test a web app like different people on different phones, with screenshots | Python |
 | [prompt-injection-scanner](https://github.com/prajwalsinha-ai/prompt-injection-scanner) | Scan code and docs for hidden instructions that try to hijack AI agents | Python |
