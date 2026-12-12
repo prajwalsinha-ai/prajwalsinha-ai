@@ -21,8 +21,8 @@ CSE-AIML student from Delhi. I build AI agents and the safety tools they need, a
 ## GitHub Stats and Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajwalsinha-ai&cache_seconds=86400&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true&hide=contribs" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalsinha-ai&cache_seconds=86400&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages" />
+  <img height="165" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
 <p align="center">
