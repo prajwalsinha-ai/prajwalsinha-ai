@@ -21,7 +21,7 @@ CSE-AIML student from Delhi. I build AI agents and the safety tools they need, a
 ## GitHub Stats and Activity
 
 <p align="center">
-  <img height="165" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="./stats.svg" alt="GitHub stats" />
   <img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
