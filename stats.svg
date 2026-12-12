@@ -1,0 +1,16 @@
+<svg width="420" height="165" viewBox="0 0 420 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats">
+  <rect width="420" height="165" rx="6" fill="#0D1117"/>
+  <text x="25" y="35" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="600" fill="#FFFFFF">Prajwal Sinha's GitHub Stats</text>
+  <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" fill="#C9D1D9">
+    <text x="25" y="65">Total Contributions</text>
+    <text x="25" y="90">Total Commits</text>
+    <text x="25" y="115">Total Stars Earned</text>
+    <text x="25" y="140">Total PRs / Issues</text>
+  </g>
+  <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="600" fill="#58A6FF" text-anchor="end">
+    <text x="395" y="65">964</text>
+    <text x="395" y="90">945</text>
+    <text x="395" y="115">11</text>
+    <text x="395" y="140">2 / 1</text>
+  </g>
+</svg>
