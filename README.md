@@ -15,3 +15,11 @@ CSE-AIML student from Delhi. I build AI agents and the safety tools they need, a
 | [prompt-injection-scanner](https://github.com/prajwalsinha-ai/prompt-injection-scanner) | Scan code and docs for hidden instructions that try to hijack AI agents | Python |
 | [agent-multi-model-router](https://github.com/prajwalsinha-ai/agent-multi-model-router) | Route agent tasks to the right model and log what it saved you | Python |
 | [agent-browser-lite](https://github.com/prajwalsinha-ai/agent-browser-lite) | Browser layer for AI agents: clean text, click and fill by label, token-cost estimates | Python |
+
+---
+
+## GitHub Stats and Activity
+
+![GitHub streak](https://streak-stats.demolab.com?user=prajwalsinha-ai&theme=tokyonight&hide_border=true)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalsinha-ai&layout=compact&theme=tokyonight&hide_border=true)
