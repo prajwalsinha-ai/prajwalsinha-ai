@@ -15,6 +15,7 @@ CSE-AIML student from Delhi. I build AI agents and the safety tools they need, a
 | [agent-safety-skills](https://github.com/prajwalsinha-ai/agent-safety-skills) | Agent Skills pack for AI agent safety: injection checks, secrets scans, MCP audits | Markdown |
 | [agent-phone-control](https://github.com/prajwalsinha-ai/agent-phone-control) | Let your agent control your Android phone over adb: tap, type, read the screen | Python |
 | [agent-eval-suite](https://github.com/prajwalsinha-ai/agent-eval-suite) | Eval harness for AI agents: golden datasets, LLM judges, trajectory scoring, CI gate | Python |
+| [agent-browser-lite](https://github.com/prajwalsinha-ai/agent-browser-lite) | Browser layer for AI agents: clean text, click and fill by label, token-cost estimates | Python |
 | [agent-multi-model-router](https://github.com/prajwalsinha-ai/agent-multi-model-router) | Route agent tasks to the right model and log what it saved you | Python |
 | [agent-app-tester](https://github.com/prajwalsinha-ai/agent-app-tester) | Test a web app like different people on different phones, with screenshots | Python |
 | [prompt-injection-scanner](https://github.com/prajwalsinha-ai/prompt-injection-scanner) | Scan code and docs for hidden instructions that try to hijack AI agents | Python |
