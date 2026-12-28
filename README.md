@@ -15,6 +15,7 @@ CSE-AIML student from Delhi. I build AI agents and the safety tools they need, a
 | [agent-eval-suite](https://github.com/prajwalsinha-ai/agent-eval-suite) | Eval harness for AI agents: golden datasets, LLM judges, trajectory scoring, CI gate | Python |
 | [prompt-injection-scanner](https://github.com/prajwalsinha-ai/prompt-injection-scanner) | Scan code and docs for hidden instructions that try to hijack AI agents | Python |
 | [agent-multi-model-router](https://github.com/prajwalsinha-ai/agent-multi-model-router) | Route agent tasks to the right model and log what it saved you | Python |
+| [vibe-app-auditor](https://github.com/prajwalsinha-ai/vibe-app-auditor) | Audit your own vibe coded app for security holes: route map, proof snippets, fixes, CI gate | Python |
 
 ---
 
