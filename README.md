@@ -1,6 +1,6 @@
 # Prajwal Sinha
 
-CSE-AIML student from Noida, India. I build AI agents, the safety tools they need, and open source software around them. I also recruit on the side.
+CSE-AIML student. I build AI agents, the safety tools they need, and open source software around them. I also recruit on the side.
 
 [prajwalsinha51@gmail.com](mailto:prajwalsinha51@gmail.com)
 
