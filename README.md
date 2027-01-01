@@ -21,6 +21,7 @@ CSE-AIML student. I build AI agents, the safety tools they need, and open source
 
 | Project | Contribution | Status |
 |---|---|---|
+| [aetherux (Google)](https://github.com/google/aetherux) | Kept tool hints and the form link in generated Flutter agent-tool descriptors, which were dropping `untrustedContentHint`, `exposedTo`, `sourceFormNodeId` and `autoSubmit` ([#318](https://github.com/google/aetherux/pull/318)). | Merged |
 | [gbench (Google DeepMind)](https://github.com/google-deepmind/gbench) | Made the CLI refuse an eval selection that expands to no suites, so `--evals plugins` with no plugins discovered errors instead of exiting 0 with zero suites run ([#313](https://github.com/google-deepmind/gbench/pull/313)). | Merged |
 | [Mesa](https://github.com/mesa/mesa) | Fixed SQL recorder identifier quoting ([#5065](https://github.com/mesa/mesa/pull/5065)), ContinuousSpaceDrawer `lw` and `ls` aliases ([#5130](https://github.com/mesa/mesa/pull/5130)), Altair container sizing across layers ([#5184](https://github.com/mesa/mesa/pull/5184)), and DiskStore rejecting valid Recorder dataset names ([#5264](https://github.com/mesa/mesa/pull/5264)). SQLRecorder now also needs to create its database folder ([#5390](https://github.com/mesa/mesa/pull/5390)). | 5 merged, 1 open |
 | [ToolIndex](https://github.com/OpenRootdev/toolindex) | Added the Open Context Memory listing, with install steps, setup notes and honest limits, then fixed the review warnings with a release and listing badge ([#703](https://github.com/OpenRootdev/toolindex/pull/703)). | Merged |
